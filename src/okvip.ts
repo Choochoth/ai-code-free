@@ -227,7 +227,9 @@ function parserCodeMessage(message: string): string[] {
     "789BET",
     "JUN88",
     "TWITTER",
-    "iPhone"
+    "iPhone",
+    "freecode",
+    "Jun88"  
   ];
 
   /*
