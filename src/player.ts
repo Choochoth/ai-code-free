@@ -10,7 +10,7 @@ const playerPools: Record<string, PlayerPool> = {
     high: ["sjd9331", "manus9331" , "aroon11", "manus9331", "manuchai", "nus9331", "areeroon", "nus9331"],
     mid: ["areeroon", "sjd9331", "nus9331", "aroon11", "manuchai", "manus9331"],
     low: ["twich4321", "manuchai", "nus3206", "sjd9331", "aroon11", "areeroon", "manus9331"],
-    all: ["manus9331", "twich4321", "areeroon", "nus3206", "aroon11", "nus9331", "manuchai", "sjd9331", "vip0955171905"]
+    all: ["manus9331", "twich4321", "areeroon", "nus3206", "aroon11", "nus9331", "manuchai", "sjd9331", "poypy789", "vip0955171905"]
   },
   thai_jun88k36: {
     very_high: ["ary11", "nuschai", "bank0760", "nus9331", "aroon11"],
