@@ -1181,7 +1181,6 @@ async function getChatsList(client: TelegramClient) {
   }
 }
 
-
 (async () => {
   await startClient();
 
