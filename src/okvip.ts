@@ -124,11 +124,11 @@ async function getInputCaptcha(imageUrl: string, site:string): Promise<{ captcha
     //   }
     // }
 
-    // if (!captchaCode || captchaCode.trim().length < 4) {
-    //   console.warn(`❗️Invalid CAPTCHA input. Skipping. Input: ${captchaCode}`);
-    //   await removeImage(tempPath);
-    //   throw new Error("Invalid CAPTCHA input");
-    // }
+    if (!captchaCode || captchaCode.trim().length < 4) {
+      console.warn(`❗️Invalid CAPTCHA input. Skipping. Input: ${captchaCode}`);
+      await removeImage(tempPath);
+      throw new Error("Invalid CAPTCHA input");
+    }
 
     const finalPath = path.join(captchaDirectory, `${captchaCode}_${timestamp}.png`);
     await fs.promises.rename(tempPath, finalPath);

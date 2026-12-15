@@ -14,4 +14,4 @@ PORT="5300"
 TELEGRAM_BOT_TOKEN="8214973405:AAESveTTeJF-7FR5IGSYAw2anm-xM4ndrlc"
 APP_SESSION="session-codeattack-local"
 SITES_SERVICE="codeattack-local"
-POLL_TARGETS=[{"channelId":"-1002142874457","messageId":5023},{"channelId":"-1002668963498","messageId":3026},{"channelId":"-1002519263985","messageId":3960}]
+POLL_TARGETS=[{"channelId":"-1002142874457","messageId":5023},{"channelId":"-1002668963498","messageId":3026},{"channelId":"-1002519263985","messageId":3960}]"

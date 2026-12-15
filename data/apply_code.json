@@ -1,21 +1,12 @@
 {
   "apply_code_today": {
-    "date": "2026-10-18",
+    "date": "2026-12-16",
     "thai_789bet": {
       "players": [],
       "playersLock": []
     },
     "thai_jun88k36": {
-      "players": [
-        {
-          "promo_code": "roX7g",
-          "time": 1792303473660,
-          "time_limit": 1792389873660,
-          "status": "success",
-          "player": "twich234",
-          "point": 27.88
-        }
-      ],
+      "players": [],
       "playersLock": []
     }
   }
